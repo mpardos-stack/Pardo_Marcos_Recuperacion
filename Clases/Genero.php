@@ -28,7 +28,7 @@ class Genero {
     }
 
     /************************************
-     * Métodos
+     * METODOS
      ************************************/
 
     public static function obtenerGeneroPorId(int $idGenero): ?Genero {

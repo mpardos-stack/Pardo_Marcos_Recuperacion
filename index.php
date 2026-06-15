@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Catálogo videojuegos y dlcs</title>
-    <link rel="stylesheet" href="vistas/estilos.css">
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 

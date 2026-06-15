@@ -26,7 +26,7 @@ class Plataforma {
     }
 
     /************************************
-     * Métodos
+     * METODOS
      ************************************/
 
     public static function obtenerPlataformaPorId(int $idPlataforma): ?Plataforma {

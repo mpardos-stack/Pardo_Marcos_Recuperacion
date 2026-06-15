@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $precio = (float)$_POST['precio'];
     $stock = (int)$_POST['stock'];
     $desarrolladora = trim($_POST['desarrolladora']);
-    $añoLanzamiento = (int)$_POST['anio'];
+    $annoLanzamiento = (int)$_POST['anio'];
     $generoId = (int)$_POST['generoId'];
     $plataformaId = (int)$_POST['plataformaId'];
     $idProducto = !empty($_POST['idProducto']) ? (int)$_POST['idProducto'] : null;
@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $tipo_mensaje = "peligro";
     } else {
         if ($idProducto) {
-            $juego = new Videojuego($titulo, $precio, $stock, $desarrolladora, $añoLanzamiento, $generoId, $plataformaId, $idProducto);
+            $juego = new Videojuego($titulo, $precio, $stock, $desarrolladora, $annoLanzamiento, $generoId, $plataformaId, $idProducto);
             if ($juego->actualizarVideojuego()) {
                 $mensaje = "Videojuego actualizado con éxito.";
                 $tipo_mensaje = "exito";
@@ -47,7 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $tipo_mensaje = "peligro";
             }
         } else {
-            $juego = new Videojuego($titulo, $precio, $stock, $desarrolladora, $añoLanzamiento, $generoId, $plataformaId);
+            $juego = new Videojuego($titulo, $precio, $stock, $desarrolladora, $annoLanzamiento, $generoId, $plataformaId);
             if ($juego->crearVideojuego()) {
                 $mensaje = "Videojuego guardado con éxito.";
                 $tipo_mensaje = "exito";
@@ -68,7 +68,7 @@ $plataformas = Plataforma::leerPlataformas();
 <head>
     <meta charset="UTF-8">
     <title>Gestión de Videojuegos</title>
-    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="../estilos.css">
 </head>
 <body>
 
